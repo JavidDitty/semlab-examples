@@ -1,1 +1,1 @@
-# junit-example
+# semlab-examples

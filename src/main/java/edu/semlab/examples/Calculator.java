@@ -1,4 +1,4 @@
-package src.main.java;
+package edu.semlab.examples;
 
 
 public class Calculator {

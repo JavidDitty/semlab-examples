@@ -1,6 +1,4 @@
-package src.test.java;
-
-import src.main.java.Calculator;
+import edu.semlab.examples.Calculator;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;

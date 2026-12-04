@@ -19,4 +19,4 @@ jobs:
       run: npm install -g pa11y
     
     - name: Run Accessibility Tests
-      run: pa11y src/main/web/bad/before/home.html
+      run: pa11y --config ./pa11y.json "file://$GITHUB_WORKSPACE/src/main/web/bad/before/home.html"
